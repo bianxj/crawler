@@ -55,6 +55,7 @@ COMPRESS_GROUP_LIST = [
 
 DEFAULT_SERIES = "未定义"
 
+
 class DownloadStatus(Enum):
     """下载状态枚举"""
     PENDING = "pending"        # 等待下载
